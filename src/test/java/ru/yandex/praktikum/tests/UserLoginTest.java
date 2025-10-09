@@ -19,7 +19,7 @@ public class UserLoginTest extends BaseTest {
     private User user;
 
     @Before
-    public void setUp() {
+    public void setUpLogin() {
         Faker faker = new Faker();
         user = new User();
         user.withEmail(faker.internet().emailAddress())
@@ -77,7 +77,7 @@ public void userLoginWithIncorrectEmailAndPassword() {
                 .body("message", is("email or password are incorrect"));
     }
     @After
-    public void tearDown() {
+    public void tearDownLogin() {
         try {
             if (user != null && user.getAccessToken() != null) {
                 try {

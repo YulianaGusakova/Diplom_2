@@ -5,7 +5,6 @@ import ru.yandex.praktikum.constants.ApiEndPoints;
 import ru.yandex.praktikum.pojo.User;
 
 import static io.restassured.RestAssured.given;
-import static java.net.HttpURLConnection.*;
 
 public class UserSteps {
     @Step("Создание пользователя")
